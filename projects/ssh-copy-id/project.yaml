@@ -1,0 +1,6 @@
+repo: https://github.com/ShortArrow/ssh-copy-id
+primary_contact: security@example.org
+dockerfile: .oss-scanner/Dockerfile
+threat_model: .oss-scanner/threat_model.md
+report_guidelines: .oss-scanner/report_guidelines.md
+patch_guidelines: .oss-scanner/patch_guidelines.md
